@@ -1,0 +1,493 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/obj/Debug/net7.0/scopedcss/projectbundle/QuizApp.bundle.scp.css",
+      "PackagePath": "staticwebassets/QuizApp.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/css/style.css",
+      "PackagePath": "staticwebassets/css/style.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/img/.DS_Store",
+      "PackagePath": "staticwebassets/img/.DS_Store"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/img/fc.png",
+      "PackagePath": "staticwebassets/img/fc.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/img/qara.png",
+      "PackagePath": "staticwebassets/img/qara.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/img/real.png",
+      "PackagePath": "staticwebassets/img/real.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/img/sabah.png",
+      "PackagePath": "staticwebassets/img/sabah.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/js/main.js",
+      "PackagePath": "staticwebassets/js/main.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/chart/chart.min.js",
+      "PackagePath": "staticwebassets/lib/chart/chart.min.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/easing/easing.js",
+      "PackagePath": "staticwebassets/lib/easing/easing.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/easing/easing.min.js",
+      "PackagePath": "staticwebassets/lib/easing/easing.min.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/.DS_Store",
+      "PackagePath": "staticwebassets/lib/owlcarousel/.DS_Store"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/LICENSE",
+      "PackagePath": "staticwebassets/lib/owlcarousel"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/ajax-loader.gif",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/ajax-loader.gif"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/owl.carousel.css",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/owl.carousel.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/owl.carousel.min.css",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/owl.carousel.min.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/owl.theme.default.css",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/owl.theme.default.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/owl.theme.default.min.css",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/owl.theme.default.min.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/owl.theme.green.css",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/owl.theme.green.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/owl.theme.green.min.css",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/owl.theme.green.min.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/assets/owl.video.play.png",
+      "PackagePath": "staticwebassets/lib/owlcarousel/assets/owl.video.play.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/owlcarousel/owl.carousel.min.js",
+      "PackagePath": "staticwebassets/lib/owlcarousel/owl.carousel.min.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/tempusdominus/css/tempusdominus-bootstrap-4.css",
+      "PackagePath": "staticwebassets/lib/tempusdominus/css/tempusdominus-bootstrap-4.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css",
+      "PackagePath": "staticwebassets/lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/tempusdominus/js/moment-timezone.min.js",
+      "PackagePath": "staticwebassets/lib/tempusdominus/js/moment-timezone.min.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/tempusdominus/js/moment.min.js",
+      "PackagePath": "staticwebassets/lib/tempusdominus/js/moment.min.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/tempusdominus/js/tempusdominus-bootstrap-4.js",
+      "PackagePath": "staticwebassets/lib/tempusdominus/js/tempusdominus-bootstrap-4.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js",
+      "PackagePath": "staticwebassets/lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/waypoints/links.php",
+      "PackagePath": "staticwebassets/lib/waypoints/links.php"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/lib/waypoints/waypoints.min.js",
+      "PackagePath": "staticwebassets/lib/waypoints/waypoints.min.js"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_accordion.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_accordion.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_alert.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_alert.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_badge.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_badge.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_breadcrumb.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_breadcrumb.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_button-group.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_button-group.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_buttons.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_buttons.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_card.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_card.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_carousel.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_carousel.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_close.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_close.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_containers.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_containers.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_dropdown.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_dropdown.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_forms.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_forms.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_functions.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_functions.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_grid.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_grid.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_helpers.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_helpers.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_images.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_images.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_list-group.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_list-group.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_mixins.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_mixins.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_modal.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_modal.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_nav.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_nav.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_navbar.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_navbar.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_offcanvas.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_offcanvas.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_pagination.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_pagination.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_popover.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_popover.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_progress.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_progress.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_reboot.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_reboot.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_root.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_root.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_spinners.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_spinners.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_tables.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_tables.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_toasts.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_toasts.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_tooltip.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_tooltip.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_transitions.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_transitions.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_type.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_type.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_utilities.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_utilities.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/_variables.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/_variables.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/bootstrap-grid.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/bootstrap-grid.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/bootstrap-reboot.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/bootstrap-reboot.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/bootstrap-utilities.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/bootstrap-utilities.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/bootstrap.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/bootstrap.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_floating-labels.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_floating-labels.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_form-check.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_form-check.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_form-control.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_form-control.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_form-range.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_form-range.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_form-select.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_form-select.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_form-text.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_form-text.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_input-group.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_input-group.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_labels.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_labels.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/forms/_validation.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/forms/_validation.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/helpers/_clearfix.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/helpers/_clearfix.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/helpers/_colored-links.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/helpers/_colored-links.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/helpers/_position.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/helpers/_position.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/helpers/_ratio.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/helpers/_ratio.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/helpers/_stretched-link.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/helpers/_stretched-link.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/helpers/_text-truncation.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/helpers/_text-truncation.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/helpers/_visually-hidden.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/helpers/_visually-hidden.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_alert.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_alert.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_border-radius.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_border-radius.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_box-shadow.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_box-shadow.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_breakpoints.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_breakpoints.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_buttons.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_buttons.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_caret.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_caret.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_clearfix.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_clearfix.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_color-scheme.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_color-scheme.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_container.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_container.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_deprecate.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_deprecate.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_forms.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_forms.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_gradients.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_gradients.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_grid.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_grid.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_image.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_image.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_list-group.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_list-group.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_lists.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_lists.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_pagination.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_pagination.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_reset-text.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_reset-text.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_resize.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_resize.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_table-variants.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_table-variants.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_text-truncate.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_text-truncate.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_transition.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_transition.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_utilities.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_utilities.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/mixins/_visually-hidden.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/mixins/_visually-hidden.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/utilities/_api.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/utilities/_api.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/scss/bootstrap/scss/vendor/_rfs.scss",
+      "PackagePath": "staticwebassets/scss/bootstrap/scss/vendor/_rfs.scss"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/uploads/questions/064ffc11-0b87-4fc0-b829-758922fe241b_contact1.png",
+      "PackagePath": "staticwebassets/uploads/questions/064ffc11-0b87-4fc0-b829-758922fe241b_contact1.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/uploads/questions/64676406-f2a5-4a21-abe1-293f9ab5b092_contact2.png",
+      "PackagePath": "staticwebassets/uploads/questions/64676406-f2a5-4a21-abe1-293f9ab5b092_contact2.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/uploads/questions/9f9e9d07-4b34-406a-b131-3ae83b3e88c9_contact3.png",
+      "PackagePath": "staticwebassets/uploads/questions/9f9e9d07-4b34-406a-b131-3ae83b3e88c9_contact3.png"
+    },
+    {
+      "Id": "/Users/elmar/Desktop/QuizApp/QuizApp/wwwroot/uploads/questions/fe3a555e-71ad-431a-963d-507a4ba40113_contact3.png",
+      "PackagePath": "staticwebassets/uploads/questions/fe3a555e-71ad-431a-963d-507a4ba40113_contact3.png"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.QuizApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.build.QuizApp.props",
+      "PackagePath": "build\\QuizApp.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.QuizApp.props",
+      "PackagePath": "buildMultiTargeting\\QuizApp.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.QuizApp.props",
+      "PackagePath": "buildTransitive\\QuizApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

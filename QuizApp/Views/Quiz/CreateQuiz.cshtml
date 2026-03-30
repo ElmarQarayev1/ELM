@@ -1,0 +1,497 @@
+﻿@model QuizApp.Models.ViewModels.QuizCreateViewModel
+
+<style>
+    .page-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-size: 2.2rem;
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .quiz-form-card {
+        background: white;
+        border-radius: 20px;
+        padding: 35px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        margin-bottom: 30px;
+    }
+
+    .form-group {
+        margin-bottom: 25px;
+    }
+
+    .form-label {
+        font-weight: 700;
+        color: #2d3748;
+        margin-bottom: 10px;
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .form-control {
+        border: 2px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 12px 18px;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+        background: #f7fafc;
+        font-weight: 500;
+        width: 100%;
+    }
+
+    .form-control:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+        background: white;
+        outline: none;
+    }
+
+    .catalog-selector {
+        background: #f8f9fa;
+        border-radius: 15px;
+        padding: 25px;
+        margin-top: 25px;
+        border: 2px solid #e9ecef;
+    }
+
+    .catalog-selector-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #2d3748;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .catalog-item {
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 15px;
+        border: 2px solid #e2e8f0;
+        transition: all 0.3s ease;
+    }
+
+    .catalog-item:hover {
+        border-color: #667eea;
+        box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+    }
+
+    .catalog-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .catalog-name {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #2d3748;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .catalog-checkbox {
+        width: 24px;
+        height: 24px;
+        cursor: pointer;
+        accent-color: #667eea;
+    }
+
+    .difficulty-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 2px solid #f1f5f9;
+    }
+
+    .difficulty-input-group {
+        text-align: center;
+    }
+
+    .difficulty-label {
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    .difficulty-label.easy { color: #28a745; }
+    .difficulty-label.medium { color: #ffc107; }
+    .difficulty-label.hard { color: #dc3545; }
+
+    .difficulty-input {
+        width: 100%;
+        padding: 10px;
+        border: 2px solid #e2e8f0;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        text-align: center;
+        font-weight: 700;
+        transition: all 0.3s ease;
+    }
+
+    .difficulty-input:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .difficulty-input.easy:focus { 
+        border-color: #28a745;
+        box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.1);
+    }
+
+    .difficulty-input.medium:focus { 
+        border-color: #ffc107;
+        box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.1);
+    }
+
+    .difficulty-input.hard:focus { 
+        border-color: #dc3545;
+        box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+    }
+
+    .available-count {
+        font-size: 0.8rem;
+        color: #6c757d;
+        margin-top: 5px;
+        font-style: italic;
+    }
+
+    .catalog-disabled {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+    .total-summary {
+        background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+        border-radius: 12px;
+        padding: 20px;
+        margin-top: 25px;
+        text-align: center;
+    }
+
+    .total-summary-title {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2d3748;
+        margin-bottom: 10px;
+    }
+
+    .total-summary-count {
+        font-size: 2rem;
+        font-weight: 800;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .btn-modern {
+        border: none;
+        padding: 14px 28px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        justify-content: center;
+    }
+
+    .btn-submit {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        width: 100%;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    }
+
+    .btn-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    .btn-back {
+        background: white;
+        color: #4a5568;
+        border: 2px solid #e2e8f0;
+        width: 100%;
+    }
+
+    .btn-back:hover {
+        background: #f7fafc;
+        border-color: #cbd5e0;
+    }
+
+    .button-group {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .text-danger {
+        color: #f56565;
+        font-size: 0.85rem;
+        margin-top: 5px;
+        display: block;
+    }
+
+    .alert-info {
+        background: #e3f2fd;
+        border: 2px solid #2196f3;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 20px;
+        color: #1976d2;
+        font-weight: 600;
+    }
+
+    @@media (max-width: 768px) {
+        .difficulty-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .button-group {
+            flex-direction: column;
+        }
+    }
+</style>
+
+<h2 class="page-header">🎯 Yeni İmtahan Yarat</h2>
+
+<div class="quiz-form-card">
+    <form asp-action="CreateQuiz" method="post" id="quizForm">
+        @Html.AntiForgeryToken()
+
+        <div class="form-group">
+            <label asp-for="Title" class="form-label">
+                📝 İmtahan Başlığı
+            </label>
+            <input asp-for="Title" class="form-control" placeholder="Məsələn: Riyaziyyat Test 1" required />
+            <span asp-validation-for="Title" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="DurationInMinutes" class="form-label">
+                ⏱️ Müddət (dəqiqə)
+            </label>
+            <input asp-for="DurationInMinutes" class="form-control" type="number" min="1" max="180" placeholder="45" required />
+            <span asp-validation-for="DurationInMinutes" class="text-danger"></span>
+        </div>
+
+        <div class="catalog-selector">
+            <div class="catalog-selector-title">
+                📚 Kataloqlardan Suallar Seçin
+            </div>
+
+            <div class="alert-info">
+                💡 Bir və ya bir neçə kataloqdan sual seçə bilərsiniz
+            </div>
+
+            <div id="catalogList">
+                @foreach (var catalog in Model.ExistingCatalogs)
+                {
+                    <div class="catalog-item" data-catalog-id="@catalog.Value">
+                        <div class="catalog-header">
+                            <label class="catalog-name">
+                                <input type="checkbox" class="catalog-checkbox" 
+                                       data-catalog-id="@catalog.Value" 
+                                       onchange="toggleCatalog(this)">
+                                <span>@catalog.Text</span>
+                            </label>
+                        </div>
+
+                        <div class="difficulty-grid catalog-disabled" id="difficulty-@catalog.Value">
+                            <div class="difficulty-input-group">
+                                <label class="difficulty-label easy">📗 Asan</label>
+                                <input type="number" 
+                                       class="difficulty-input easy"
+                                       name="CatalogQuestions[@catalog.Value].Easy"
+                                       min="0" max="100" 
+                                       value="0"
+                                       data-catalog="@catalog.Value"
+                                       data-difficulty="easy"
+                                       oninput="updateTotal()"
+                                       disabled>
+                                <div class="available-count" id="easy-available-@catalog.Value">Yüklənir...</div>
+                            </div>
+
+                            <div class="difficulty-input-group">
+                                <label class="difficulty-label medium">📙 Orta</label>
+                                <input type="number" 
+                                       class="difficulty-input medium"
+                                       name="CatalogQuestions[@catalog.Value].Medium"
+                                       min="0" max="100" 
+                                       value="0"
+                                       data-catalog="@catalog.Value"
+                                       data-difficulty="medium"
+                                       oninput="updateTotal()"
+                                       disabled>
+                                <div class="available-count" id="medium-available-@catalog.Value">Yüklənir...</div>
+                            </div>
+
+                            <div class="difficulty-input-group">
+                                <label class="difficulty-label hard">📕 Çətin</label>
+                                <input type="number" 
+                                       class="difficulty-input hard"
+                                       name="CatalogQuestions[@catalog.Value].Hard"
+                                       min="0" max="100" 
+                                       value="0"
+                                       data-catalog="@catalog.Value"
+                                       data-difficulty="hard"
+                                       oninput="updateTotal()"
+                                       disabled>
+                                <div class="available-count" id="hard-available-@catalog.Value">Yüklənir...</div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+
+            <div class="total-summary">
+                <div class="total-summary-title">Ümumi Sual Sayı</div>
+                <div class="total-summary-count" id="totalQuestions">0</div>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button type="submit" class="btn-modern btn-submit">
+                ✅ İmtahan Yarat
+            </button>
+            <a asp-action="Index" class="btn-modern btn-back">
+                ↩️ Geri Dön
+            </a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        let catalogQuestions = {};
+
+        // Səhifə yüklənəndə bütün kataloqlar üçün sualları yüklə
+        document.addEventListener('DOMContentLoaded', function() {
+            @foreach (var catalog in Model.ExistingCatalogs)
+            {
+                @:loadCatalogQuestions(@catalog.Value);
+            }
+        });
+
+        function loadCatalogQuestions(catalogId) {
+            fetch(`/Quiz/GetQuestionsByCatalogId?catalogId=${catalogId}`)
+                .then(response => response.json())
+                .then(questions => {
+                    const easy = questions.filter(q => q.difficulty === 1).length;
+                    const medium = questions.filter(q => q.difficulty === 2).length;
+                    const hard = questions.filter(q => q.difficulty === 3).length;
+
+                    catalogQuestions[catalogId] = { easy, medium, hard };
+
+                    document.getElementById(`easy-available-${catalogId}`).textContent = `Mövcud: ${easy}`;
+                    document.getElementById(`medium-available-${catalogId}`).textContent = `Mövcud: ${medium}`;
+                    document.getElementById(`hard-available-${catalogId}`).textContent = `Mövcud: ${hard}`;
+                })
+                .catch(error => {
+                    console.error('Xəta:', error);
+                    document.getElementById(`easy-available-${catalogId}`).textContent = 'Xəta';
+                    document.getElementById(`medium-available-${catalogId}`).textContent = 'Xəta';
+                    document.getElementById(`hard-available-${catalogId}`).textContent = 'Xəta';
+                });
+        }
+
+        function toggleCatalog(checkbox) {
+            const catalogId = checkbox.dataset.catalogId;
+            const difficultySection = document.getElementById(`difficulty-${catalogId}`);
+            const inputs = difficultySection.querySelectorAll('input');
+
+            if (checkbox.checked) {
+                difficultySection.classList.remove('catalog-disabled');
+                inputs.forEach(input => input.disabled = false);
+            } else {
+                difficultySection.classList.add('catalog-disabled');
+                inputs.forEach(input => {
+                    input.disabled = true;
+                    input.value = 0;
+                });
+                updateTotal();
+            }
+        }
+
+        function updateTotal() {
+            let total = 0;
+            document.querySelectorAll('.difficulty-input:not([disabled])').forEach(input => {
+                total += parseInt(input.value) || 0;
+            });
+            document.getElementById('totalQuestions').textContent = total;
+        }
+
+        document.getElementById('quizForm').addEventListener('submit', function(e) {
+            let total = 0;
+            let hasError = false;
+
+            document.querySelectorAll('.catalog-checkbox:checked').forEach(checkbox => {
+                const catalogId = checkbox.dataset.catalogId;
+                const easyInput = document.querySelector(`input[data-catalog="${catalogId}"][data-difficulty="easy"]`);
+                const mediumInput = document.querySelector(`input[data-catalog="${catalogId}"][data-difficulty="medium"]`);
+                const hardInput = document.querySelector(`input[data-catalog="${catalogId}"][data-difficulty="hard"]`);
+
+                const easy = parseInt(easyInput.value) || 0;
+                const medium = parseInt(mediumInput.value) || 0;
+                const hard = parseInt(hardInput.value) || 0;
+
+                total += easy + medium + hard;
+
+                // Mövcud suallarla müqayisə et
+                if (catalogQuestions[catalogId]) {
+                    if (easy > catalogQuestions[catalogId].easy) {
+                        e.preventDefault();
+                        alert(`"${checkbox.parentElement.querySelector('span').textContent}" kataloqunda maksimum ${catalogQuestions[catalogId].easy} asan sual mövcuddur`);
+                        hasError = true;
+                        return;
+                    }
+                    if (medium > catalogQuestions[catalogId].medium) {
+                        e.preventDefault();
+                        alert(`"${checkbox.parentElement.querySelector('span').textContent}" kataloqunda maksimum ${catalogQuestions[catalogId].medium} orta sual mövcuddur`);
+                        hasError = true;
+                        return;
+                    }
+                    if (hard > catalogQuestions[catalogId].hard) {
+                        e.preventDefault();
+                        alert(`"${checkbox.parentElement.querySelector('span').textContent}" kataloqunda maksimum ${catalogQuestions[catalogId].hard} çətin sual mövcuddur`);
+                        hasError = true;
+                        return;
+                    }
+                }
+            });
+
+            if (hasError) return;
+
+            if (total === 0) {
+                e.preventDefault();
+                alert('Ən azı bir kataloqdan sual seçməlisiniz');
+                return;
+            }
+
+            const checkedCatalogs = document.querySelectorAll('.catalog-checkbox:checked');
+            if (checkedCatalogs.length === 0) {
+                e.preventDefault();
+                alert('Ən azı bir kataloq seçməlisiniz');
+                return;
+            }
+        });
+    </script>
+}

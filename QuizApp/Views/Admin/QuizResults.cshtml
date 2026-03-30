@@ -1,0 +1,414 @@
+@model QuizApp.Models.ViewModels.AdminDashboardViewModel
+@{
+    ViewData["Title"] = "İmtahan Nəticələri";
+}
+
+<style>
+    .stats-card {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border-radius: 15px;
+        padding: 25px;
+        margin-bottom: 20px;
+        box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    }
+    
+    .stats-card h3 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin: 0;
+    }
+    
+    .stats-card p {
+        margin: 5px 0 0;
+        opacity: 0.9;
+        font-size: 1rem;
+    }
+    
+    .results-table {
+        background: white;
+        border-radius: 15px;
+        padding: 25px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .table {
+        margin-bottom: 0;
+    }
+    
+    .table thead th {
+        background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+        color: #667eea;
+        font-weight: 700;
+        border: none;
+        padding: 15px;
+    }
+    
+    .table tbody tr {
+        transition: all 0.3s ease;
+    }
+    
+    .table tbody tr:hover {
+        background: #f8f9ff;
+        transform: scale(1.01);
+    }
+    
+    .badge-score {
+        padding: 8px 15px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+    
+    .badge-excellent {
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        color: white;
+    }
+    
+    .badge-good {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        color: white;
+    }
+    
+    .badge-average {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        color: white;
+    }
+    
+    .badge-poor {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+    }
+    
+    .page-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 30px;
+    }
+    
+    .page-header h2 {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+        margin: 0;
+    }
+    
+    .btn-user-link {
+        color: #667eea;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-user-link:hover {
+        color: #764ba2;
+        text-decoration: underline;
+    }
+
+    .search-box {
+        margin-bottom: 20px;
+    }
+
+    .search-box input {
+        border-radius: 10px;
+        border: 2px solid #e0e0e0;
+        padding: 12px 20px;
+        transition: all 0.3s ease;
+    }
+
+    .search-box input:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+
+    .btn-details {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-block;
+        margin-right: 5px;
+    }
+
+    .btn-details:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        color: white;
+    }
+
+    .btn-delete {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+    .btn-delete:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+    }
+
+    .action-cell {
+        text-align: center;
+    }
+
+    /* Toast bildirişləri */
+    .toast-container {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 9999;
+    }
+
+    .toast {
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 10px;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+        min-width: 300px;
+        animation: slideIn 0.3s ease;
+    }
+
+    .toast.success {
+        border-left: 5px solid #38ef7d;
+    }
+
+    .toast.error {
+        border-left: 5px solid #f5576c;
+    }
+
+    @@keyframes slideIn {
+        from {
+            transform: translateX(400px);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+</style>
+
+<div class="page-header">
+    <h2><i class="fas fa-chart-bar me-2"></i>İmtahan Nəticələri</h2>
+</div>
+
+<!-- Statistika -->
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="stats-card">
+            <h3>@Model.TotalUsers</h3>
+            <p><i class="fas fa-users me-2"></i>Ümumi İstifadəçilər</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stats-card" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+            <h3>@Model.TotalQuizzesTaken</h3>
+            <p><i class="fas fa-clipboard-check me-2"></i>Verilmiş İmtahanlar</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stats-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <h3>@Model.AverageScore%</h3>
+            <p><i class="fas fa-star me-2"></i>Orta Nəticə</p>
+        </div>
+    </div>
+</div>
+
+<!-- Axtarış -->
+<div class="search-box">
+    <input type="text" id="searchInput" class="form-control" placeholder="İstifadəçi və ya imtahan adı ilə axtar...">
+</div>
+
+<!-- Nəticələr cədvəli -->
+<div class="results-table">
+    @if (Model.Results.Any())
+    {
+        <div class="table-responsive">
+            <table class="table table-hover" id="resultsTable">
+                <thead>
+                    <tr>
+                        <th>İstifadəçi</th>
+                        <th>Tam Ad</th>
+                        <th>İmtahan</th>
+                        <th>Bal</th>
+                        <th>Faiz</th>
+                        <th>Tarix</th>
+                        <th class="action-cell">Əməliyyatlar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var result in Model.Results)
+                    {
+                        <tr data-result-id="@result.Id">
+                            <td>
+                                <a href="@Url.Action("UserResults", new { userId = result.UserName })" 
+                                   class="btn-user-link">
+                                    <i class="fas fa-user-circle me-2"></i>@result.UserName
+                                </a>
+                            </td>
+                            <td>@result.FullName</td>
+                            <td>@result.QuizTitle</td>
+                            <td>@result.Score / @result.TotalQuestions</td>
+                            <td>
+                                @{
+                                    var badgeClass = result.Percentage >= 80 ? "badge-excellent" :
+                                                     result.Percentage >= 60 ? "badge-good" :
+                                                     result.Percentage >= 40 ? "badge-average" : "badge-poor";
+                                }
+                                <span class="badge-score @badgeClass">@result.Percentage%</span>
+                            </td>
+                            <td>@result.CompletedAt.ToString("dd.MM.yyyy HH:mm")</td>
+                            <td class="action-cell">
+                                <a href="@Url.Action("ResultDetails", new { id = result.Id })" 
+                                   class="btn-details">
+                                    <i class="fas fa-eye me-1"></i>Bax
+                                </a>
+                                <button onclick="deleteResult(@result.Id)" class="btn-delete">
+                                    <i class="fas fa-trash me-1"></i>Sil
+                                </button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-inbox fa-3x text-muted mb-3"></i>
+            <p class="text-muted">Hələ ki heç bir imtahan nəticəsi yoxdur.</p>
+        </div>
+    }
+</div>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toastContainer"></div>
+
+@section scripts {
+    <script>
+        // Canlı axtarış
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            const searchTerm = this.value.toLowerCase();
+            const rows = document.querySelectorAll('#resultsTable tbody tr');
+            
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                row.style.display = text.includes(searchTerm) ? '' : 'none';
+            });
+        });
+
+        // Toast bildirişi göstərmək
+        function showToast(message, type) {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            toast.innerHTML = `
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}" 
+                       style="font-size: 1.5rem; color: ${type === 'success' ? '#38ef7d' : '#f5576c'};"></i>
+                    <div>
+                        <strong>${type === 'success' ? 'Uğurlu' : 'Xəta'}</strong>
+                        <div>${message}</div>
+                    </div>
+                </div>
+            `;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // Nəticəni silmək
+        function deleteResult(id) {
+            if (!confirm('Bu nəticəni silmək istədiyinizdən əminsiniz?')) {
+                return;
+            }
+
+            // FormData ilə CSRF token göndərmək
+            const formData = new FormData();
+            formData.append('id', id);
+            
+            // Anti-forgery token əlavə et
+            const token = document.querySelector('input[name="__RequestVerificationToken"]');
+            if (token) {
+                formData.append('__RequestVerificationToken', token.value);
+            }
+
+            fetch('@Url.Action("DeleteResult", "Admin")', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.json();
+            })
+            .then(data => {
+                console.log('Response:', data);
+                if (data.success) {
+                    // Sətri silmək
+                    const row = document.querySelector(`tr[data-result-id="${id}"]`);
+                    if (row) {
+                        row.style.animation = 'fadeOut 0.5s ease';
+                        setTimeout(() => {
+                            row.remove();
+                            // Cədvəl boşdursa mesaj göstər
+                            if (document.querySelectorAll('#resultsTable tbody tr').length === 0) {
+                                location.reload();
+                            }
+                        }, 500);
+                    }
+                    showToast(data.message, 'success');
+                } else {
+                    showToast(data.message, 'error');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showToast('Xəta baş verdi: ' + error.message, 'error');
+            });
+        }
+    </script>
+    
+    <style>
+        @@keyframes fadeOut {
+            from {
+                opacity: 1;
+                transform: scale(1);
+            }
+            to {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+        }
+
+        @@keyframes slideOut {
+            from {
+                transform: translateX(0);
+                opacity: 1;
+            }
+            to {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+        }
+    </style>
+    
+    @Html.AntiForgeryToken()
+}
